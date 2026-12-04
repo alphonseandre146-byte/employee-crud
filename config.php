@@ -4,7 +4,7 @@ server with default setting (user 'root' with no password) */
 define('DB_SERVER', 'mysql-3460cc7c-alphonseandre146-6a04.a.aivencloud.com');
 define('DB_USERNAME', 'avnadmin');
 define('DB_PASSWORD', 'AVNS_eGrdE1E4wTNxqA65FrE');
-define('DB_NAME', 'Employee_crud');
+define('DB_NAME', 'employee_crud');
 define('DB_PORT', '17943');
  
 /* Attempt to connect to MySQL database */
